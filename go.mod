@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/IBM/go-sdk-core/v5 v5.25.4
-	github.com/IBM/secrets-manager-go-sdk/v2 v2.0.28
+	github.com/IBM/secrets-manager-go-sdk/v2 v2.0.30
 	github.com/go-openapi/strfmt v0.27.5
 	github.com/gonvenience/bunt v1.4.3
 )
@@ -28,7 +28,7 @@ require (
 	github.com/oklog/ulid/v2 v2.1.2 // indirect
 	go.yaml.in/yaml/v2 v2.4.5 // indirect
 	golang.org/x/crypto v0.60.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/term v0.48.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
