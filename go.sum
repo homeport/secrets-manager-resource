@@ -1,7 +1,7 @@
 github.com/IBM/go-sdk-core/v5 v5.25.4 h1:Xmlv8hvj6PdJQpPcACHoDOqPGWa3jf6UUWCFAMiE1F4=
 github.com/IBM/go-sdk-core/v5 v5.25.4/go.mod h1:83BKM+mYr4eUlkiCJWf36wjF7PSdOOAxeIjTfoSCnTg=
-github.com/IBM/secrets-manager-go-sdk/v2 v2.0.30 h1:V5KVxT8TPZkQjsKG5IbVyvgLWIpSvgoveuOn/pZFNHk=
-github.com/IBM/secrets-manager-go-sdk/v2 v2.0.30/go.mod h1:FzuAR7wo9ePoLlaQYu6X7ztnsquFS2ARS/iCQ0RtYa4=
+github.com/IBM/secrets-manager-go-sdk/v2 v2.0.31 h1:BkvrEjE+Bwodn17A7FqNdI78nTRjncEWSh97URIiIDc=
+github.com/IBM/secrets-manager-go-sdk/v2 v2.0.31/go.mod h1:zBkG/T+MP8/9jrd+JGVON89ArdzbWNSoMWlVkVbZOuQ=
 github.com/Masterminds/semver/v3 v3.4.0 h1:Zog+i5UMtVoCU8oKka5P7i9q9HgrJeGzI9SA1Xbatp0=
 github.com/Masterminds/semver/v3 v3.4.0/go.mod h1:4V+yj/TJE1HU9XfppCwVMZq3I84lprf4nC11bSS5beM=
 github.com/fatih/color v1.16.0 h1:zmkK9Ngbjj+K0yRhTVONQh1p/HknKYSlNT+vZCzyokM=
