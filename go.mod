@@ -11,7 +11,7 @@ require (
 
 require (
 	github.com/gabriel-vasile/mimetype v1.4.17 // indirect
-	github.com/go-openapi/errors v0.22.9 // indirect
+	github.com/go-openapi/errors v0.23.0 // indirect
 	github.com/go-playground/locales v0.14.2 // indirect
 	github.com/go-playground/universal-translator v0.18.2 // indirect
 	github.com/go-playground/validator/v10 v10.30.6 // indirect
