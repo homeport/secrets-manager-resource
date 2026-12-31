@@ -5,7 +5,7 @@ go 1.26.7
 require (
 	github.com/IBM/go-sdk-core/v5 v5.25.5
 	github.com/IBM/secrets-manager-go-sdk/v2 v2.0.36
-	github.com/go-openapi/strfmt v0.28.2
+	github.com/go-openapi/strfmt v0.29.0
 	github.com/gonvenience/bunt v1.4.3
 )
 
